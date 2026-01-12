@@ -1,0 +1,847 @@
+[2026-01-06 09:29:03] Exception: Error
+Message: Class "ChatRepository" not found
+File: /home/szabolcs/padlascrm/notifications_sse.php (Line: 38)
+Trace:
+#0 {main}
+--------------------------------------------------------------------------------
+[2026-01-08 09:39:45] Exception: PDOException
+Message: SQLSTATE[HY000]: General error: 2006 Server has gone away
+File: /home/szabolcs/padlascrm/repositories/NotificationRepository.php (Line: 104)
+Trace:
+#0 /home/szabolcs/padlascrm/repositories/NotificationRepository.php(104): PDO->prepare()
+#1 /home/szabolcs/padlascrm/notifications_sse.php(96): NotificationRepository->getNewClientsByCounty()
+#2 {main}
+--------------------------------------------------------------------------------
+[2026-01-08 09:39:45] Failed to log error to database: SQLSTATE[HY000]: General error: 2006 Server has gone away
+[2026-01-08 09:39:56] Exception: PDOException
+Message: SQLSTATE[HY000]: General error: 2006 Server has gone away
+File: /home/szabolcs/padlascrm/repositories/NotificationRepository.php (Line: 104)
+Trace:
+#0 /home/szabolcs/padlascrm/repositories/NotificationRepository.php(104): PDO->prepare()
+#1 /home/szabolcs/padlascrm/notifications_sse.php(96): NotificationRepository->getNewClientsByCounty()
+#2 {main}
+--------------------------------------------------------------------------------
+[2026-01-08 09:39:56] Failed to log error to database: SQLSTATE[HY000]: General error: 2006 Server has gone away
+[2026-01-08 09:40:05] Exception: PDOException
+Message: SQLSTATE[HY000]: General error: 2006 Server has gone away
+File: /home/szabolcs/padlascrm/repositories/NotificationRepository.php (Line: 104)
+Trace:
+#0 /home/szabolcs/padlascrm/repositories/NotificationRepository.php(104): PDO->prepare()
+#1 /home/szabolcs/padlascrm/notifications_sse.php(96): NotificationRepository->getNewClientsByCounty()
+#2 {main}
+--------------------------------------------------------------------------------
+[2026-01-08 09:40:05] Failed to log error to database: SQLSTATE[HY000]: General error: 2006 Server has gone away
+[2026-01-08 09:40:11] Exception: PDOException
+Message: SQLSTATE[HY000]: General error: 2006 Server has gone away
+File: /home/szabolcs/padlascrm/repositories/NotificationRepository.php (Line: 104)
+Trace:
+#0 /home/szabolcs/padlascrm/repositories/NotificationRepository.php(104): PDO->prepare()
+#1 /home/szabolcs/padlascrm/notifications_sse.php(96): NotificationRepository->getNewClientsByCounty()
+#2 {main}
+--------------------------------------------------------------------------------
+[2026-01-08 09:40:11] Failed to log error to database: SQLSTATE[HY000]: General error: 2006 Server has gone away
+[2026-01-08 13:58:33] WARNING: require_once(/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php): Failed to open stream: No such file or directory in /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+[2026-01-08 13:58:33] Exception: Error
+Message: Failed opening required '/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php')
+File: /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+Trace:
+#0 {main}
+--------------------------------------------------------------------------------
+[2026-01-08 13:58:34] WARNING: require_once(/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php): Failed to open stream: No such file or directory in /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+[2026-01-08 13:58:34] Exception: Error
+Message: Failed opening required '/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php')
+File: /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+Trace:
+#0 {main}
+--------------------------------------------------------------------------------
+[2026-01-08 13:58:45] WARNING: require_once(/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php): Failed to open stream: No such file or directory in /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+[2026-01-08 13:58:45] Exception: Error
+Message: Failed opening required '/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php')
+File: /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+Trace:
+#0 {main}
+--------------------------------------------------------------------------------
+[2026-01-08 13:58:55] WARNING: require_once(/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php): Failed to open stream: No such file or directory in /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+[2026-01-08 13:58:55] Exception: Error
+Message: Failed opening required '/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php')
+File: /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+Trace:
+#0 {main}
+--------------------------------------------------------------------------------
+[2026-01-08 13:59:03] WARNING: require_once(/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php): Failed to open stream: No such file or directory in /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+[2026-01-08 13:59:03] Exception: Error
+Message: Failed opening required '/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php')
+File: /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+Trace:
+#0 {main}
+--------------------------------------------------------------------------------
+[2026-01-08 13:59:10] WARNING: require_once(/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php): Failed to open stream: No such file or directory in /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+[2026-01-08 13:59:10] Exception: Error
+Message: Failed opening required '/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php')
+File: /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+Trace:
+#0 {main}
+--------------------------------------------------------------------------------
+[2026-01-08 13:59:13] WARNING: require_once(/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php): Failed to open stream: No such file or directory in /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+[2026-01-08 13:59:13] Exception: Error
+Message: Failed opening required '/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php')
+File: /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+Trace:
+#0 {main}
+--------------------------------------------------------------------------------
+[2026-01-08 13:59:30] WARNING: require_once(/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php): Failed to open stream: No such file or directory in /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+[2026-01-08 13:59:30] Exception: Error
+Message: Failed opening required '/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php')
+File: /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+Trace:
+#0 {main}
+--------------------------------------------------------------------------------
+[2026-01-08 13:59:39] WARNING: require_once(/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php): Failed to open stream: No such file or directory in /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+[2026-01-08 13:59:39] Exception: Error
+Message: Failed opening required '/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php')
+File: /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+Trace:
+#0 {main}
+--------------------------------------------------------------------------------
+[2026-01-08 13:59:46] WARNING: require_once(/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php): Failed to open stream: No such file or directory in /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+[2026-01-08 13:59:46] Exception: Error
+Message: Failed opening required '/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php')
+File: /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+Trace:
+#0 {main}
+--------------------------------------------------------------------------------
+[2026-01-08 13:59:53] WARNING: require_once(/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php): Failed to open stream: No such file or directory in /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+[2026-01-08 13:59:53] Exception: Error
+Message: Failed opening required '/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php')
+File: /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+Trace:
+#0 {main}
+--------------------------------------------------------------------------------
+[2026-01-08 13:59:53] WARNING: require_once(/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php): Failed to open stream: No such file or directory in /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+[2026-01-08 13:59:53] Exception: Error
+Message: Failed opening required '/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php')
+File: /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+Trace:
+#0 {main}
+--------------------------------------------------------------------------------
+[2026-01-08 14:00:07] WARNING: require_once(/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php): Failed to open stream: No such file or directory in /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+[2026-01-08 14:00:07] Exception: Error
+Message: Failed opening required '/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php')
+File: /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+Trace:
+#0 {main}
+--------------------------------------------------------------------------------
+[2026-01-08 14:00:27] WARNING: require_once(/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php): Failed to open stream: No such file or directory in /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+[2026-01-08 14:00:27] Exception: Error
+Message: Failed opening required '/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php')
+File: /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+Trace:
+#0 {main}
+--------------------------------------------------------------------------------
+[2026-01-08 14:00:38] WARNING: require_once(/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php): Failed to open stream: No such file or directory in /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+[2026-01-08 14:00:38] Exception: Error
+Message: Failed opening required '/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php')
+File: /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+Trace:
+#0 {main}
+--------------------------------------------------------------------------------
+[2026-01-08 14:00:39] WARNING: require_once(/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php): Failed to open stream: No such file or directory in /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+[2026-01-08 14:00:39] Exception: Error
+Message: Failed opening required '/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php')
+File: /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+Trace:
+#0 {main}
+--------------------------------------------------------------------------------
+[2026-01-08 14:00:47] WARNING: require_once(/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php): Failed to open stream: No such file or directory in /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+[2026-01-08 14:00:47] Exception: Error
+Message: Failed opening required '/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php')
+File: /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+Trace:
+#0 {main}
+--------------------------------------------------------------------------------
+[2026-01-08 14:00:53] WARNING: require_once(/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php): Failed to open stream: No such file or directory in /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+[2026-01-08 14:00:53] Exception: Error
+Message: Failed opening required '/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php')
+File: /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+Trace:
+#0 {main}
+--------------------------------------------------------------------------------
+[2026-01-08 14:00:56] WARNING: require_once(/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php): Failed to open stream: No such file or directory in /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+[2026-01-08 14:00:56] Exception: Error
+Message: Failed opening required '/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php')
+File: /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+Trace:
+#0 {main}
+--------------------------------------------------------------------------------
+[2026-01-08 14:01:03] WARNING: require_once(/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php): Failed to open stream: No such file or directory in /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+[2026-01-08 14:01:03] Exception: Error
+Message: Failed opening required '/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php')
+File: /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+Trace:
+#0 {main}
+--------------------------------------------------------------------------------
+[2026-01-08 14:01:10] WARNING: require_once(/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php): Failed to open stream: No such file or directory in /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+[2026-01-08 14:01:10] Exception: Error
+Message: Failed opening required '/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php')
+File: /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+Trace:
+#0 {main}
+--------------------------------------------------------------------------------
+[2026-01-08 14:01:17] WARNING: require_once(/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php): Failed to open stream: No such file or directory in /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+[2026-01-08 14:01:17] Exception: Error
+Message: Failed opening required '/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php')
+File: /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+Trace:
+#0 {main}
+--------------------------------------------------------------------------------
+[2026-01-08 14:01:24] WARNING: require_once(/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php): Failed to open stream: No such file or directory in /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+[2026-01-08 14:01:24] Exception: Error
+Message: Failed opening required '/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php')
+File: /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+Trace:
+#0 {main}
+--------------------------------------------------------------------------------
+[2026-01-08 14:01:33] WARNING: require_once(/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php): Failed to open stream: No such file or directory in /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+[2026-01-08 14:01:33] Exception: Error
+Message: Failed opening required '/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php')
+File: /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+Trace:
+#0 {main}
+--------------------------------------------------------------------------------
+[2026-01-08 14:01:37] WARNING: require_once(/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php): Failed to open stream: No such file or directory in /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+[2026-01-08 14:01:37] Exception: Error
+Message: Failed opening required '/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php')
+File: /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+Trace:
+#0 {main}
+--------------------------------------------------------------------------------
+[2026-01-08 14:01:52] WARNING: require_once(/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php): Failed to open stream: No such file or directory in /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+[2026-01-08 14:01:52] Exception: Error
+Message: Failed opening required '/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php')
+File: /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+Trace:
+#0 {main}
+--------------------------------------------------------------------------------
+[2026-01-08 14:01:53] WARNING: require_once(/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php): Failed to open stream: No such file or directory in /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+[2026-01-08 14:01:53] Exception: Error
+Message: Failed opening required '/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php')
+File: /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+Trace:
+#0 {main}
+--------------------------------------------------------------------------------
+[2026-01-08 14:02:07] WARNING: require_once(/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php): Failed to open stream: No such file or directory in /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+[2026-01-08 14:02:07] Exception: Error
+Message: Failed opening required '/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php')
+File: /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+Trace:
+#0 {main}
+--------------------------------------------------------------------------------
+[2026-01-08 14:02:23] WARNING: require_once(/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php): Failed to open stream: No such file or directory in /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+[2026-01-08 14:02:23] Exception: Error
+Message: Failed opening required '/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php')
+File: /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+Trace:
+#0 {main}
+--------------------------------------------------------------------------------
+[2026-01-08 14:02:32] WARNING: require_once(/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php): Failed to open stream: No such file or directory in /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+[2026-01-08 14:02:32] Exception: Error
+Message: Failed opening required '/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php')
+File: /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+Trace:
+#0 {main}
+--------------------------------------------------------------------------------
+[2026-01-08 14:02:38] WARNING: require_once(/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php): Failed to open stream: No such file or directory in /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+[2026-01-08 14:02:38] Exception: Error
+Message: Failed opening required '/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php')
+File: /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+Trace:
+#0 {main}
+--------------------------------------------------------------------------------
+[2026-01-08 14:02:41] WARNING: require_once(/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php): Failed to open stream: No such file or directory in /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+[2026-01-08 14:02:41] Exception: Error
+Message: Failed opening required '/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php')
+File: /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+Trace:
+#0 {main}
+--------------------------------------------------------------------------------
+[2026-01-08 14:02:57] WARNING: require_once(/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php): Failed to open stream: No such file or directory in /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+[2026-01-08 14:02:57] Exception: Error
+Message: Failed opening required '/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php')
+File: /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+Trace:
+#0 {main}
+--------------------------------------------------------------------------------
+[2026-01-08 14:03:04] WARNING: require_once(/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php): Failed to open stream: No such file or directory in /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+[2026-01-08 14:03:04] Exception: Error
+Message: Failed opening required '/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php')
+File: /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+Trace:
+#0 {main}
+--------------------------------------------------------------------------------
+[2026-01-08 14:03:04] WARNING: require_once(/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php): Failed to open stream: No such file or directory in /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+[2026-01-08 14:03:04] Exception: Error
+Message: Failed opening required '/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php')
+File: /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+Trace:
+#0 {main}
+--------------------------------------------------------------------------------
+[2026-01-08 14:03:15] WARNING: require_once(/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php): Failed to open stream: No such file or directory in /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+[2026-01-08 14:03:15] Exception: Error
+Message: Failed opening required '/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php')
+File: /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+Trace:
+#0 {main}
+--------------------------------------------------------------------------------
+[2026-01-08 14:03:26] WARNING: require_once(/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php): Failed to open stream: No such file or directory in /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+[2026-01-08 14:03:26] Exception: Error
+Message: Failed opening required '/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php')
+File: /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+Trace:
+#0 {main}
+--------------------------------------------------------------------------------
+[2026-01-08 14:03:34] WARNING: require_once(/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php): Failed to open stream: No such file or directory in /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+[2026-01-08 14:03:34] Exception: Error
+Message: Failed opening required '/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php')
+File: /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+Trace:
+#0 {main}
+--------------------------------------------------------------------------------
+[2026-01-08 14:03:45] WARNING: require_once(/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php): Failed to open stream: No such file or directory in /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+[2026-01-08 14:03:45] Exception: Error
+Message: Failed opening required '/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php')
+File: /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+Trace:
+#0 {main}
+--------------------------------------------------------------------------------
+[2026-01-08 14:03:53] WARNING: require_once(/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php): Failed to open stream: No such file or directory in /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+[2026-01-08 14:03:53] Exception: Error
+Message: Failed opening required '/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php')
+File: /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+Trace:
+#0 {main}
+--------------------------------------------------------------------------------
+[2026-01-08 14:04:00] WARNING: require_once(/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php): Failed to open stream: No such file or directory in /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+[2026-01-08 14:04:00] Exception: Error
+Message: Failed opening required '/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php')
+File: /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+Trace:
+#0 {main}
+--------------------------------------------------------------------------------
+[2026-01-08 14:04:02] WARNING: require_once(/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php): Failed to open stream: No such file or directory in /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+[2026-01-08 14:04:02] Exception: Error
+Message: Failed opening required '/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php')
+File: /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+Trace:
+#0 {main}
+--------------------------------------------------------------------------------
+[2026-01-08 14:04:09] WARNING: require_once(/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php): Failed to open stream: No such file or directory in /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+[2026-01-08 14:04:09] Exception: Error
+Message: Failed opening required '/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php')
+File: /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+Trace:
+#0 {main}
+--------------------------------------------------------------------------------
+[2026-01-08 14:04:12] WARNING: require_once(/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php): Failed to open stream: No such file or directory in /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+[2026-01-08 14:04:12] Exception: Error
+Message: Failed opening required '/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php')
+File: /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+Trace:
+#0 {main}
+--------------------------------------------------------------------------------
+[2026-01-08 14:04:20] WARNING: require_once(/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php): Failed to open stream: No such file or directory in /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+[2026-01-08 14:04:20] Exception: Error
+Message: Failed opening required '/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php')
+File: /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+Trace:
+#0 {main}
+--------------------------------------------------------------------------------
+[2026-01-08 14:04:27] WARNING: require_once(/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php): Failed to open stream: No such file or directory in /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+[2026-01-08 14:04:27] Exception: Error
+Message: Failed opening required '/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php')
+File: /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+Trace:
+#0 {main}
+--------------------------------------------------------------------------------
+[2026-01-08 14:04:42] WARNING: require_once(/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php): Failed to open stream: No such file or directory in /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+[2026-01-08 14:04:42] Exception: Error
+Message: Failed opening required '/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php')
+File: /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+Trace:
+#0 {main}
+--------------------------------------------------------------------------------
+[2026-01-08 14:04:52] WARNING: require_once(/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php): Failed to open stream: No such file or directory in /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+[2026-01-08 14:04:52] Exception: Error
+Message: Failed opening required '/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php')
+File: /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+Trace:
+#0 {main}
+--------------------------------------------------------------------------------
+[2026-01-08 14:04:54] WARNING: require_once(/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php): Failed to open stream: No such file or directory in /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+[2026-01-08 14:04:54] Exception: Error
+Message: Failed opening required '/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php')
+File: /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+Trace:
+#0 {main}
+--------------------------------------------------------------------------------
+[2026-01-08 14:05:02] WARNING: require_once(/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php): Failed to open stream: No such file or directory in /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+[2026-01-08 14:05:02] Exception: Error
+Message: Failed opening required '/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php')
+File: /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+Trace:
+#0 {main}
+--------------------------------------------------------------------------------
+[2026-01-08 14:05:07] WARNING: require_once(/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php): Failed to open stream: No such file or directory in /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+[2026-01-08 14:05:07] Exception: Error
+Message: Failed opening required '/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php')
+File: /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+Trace:
+#0 {main}
+--------------------------------------------------------------------------------
+[2026-01-08 14:05:08] WARNING: require_once(/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php): Failed to open stream: No such file or directory in /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+[2026-01-08 14:05:08] Exception: Error
+Message: Failed opening required '/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php')
+File: /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+Trace:
+#0 {main}
+--------------------------------------------------------------------------------
+[2026-01-08 14:05:17] WARNING: require_once(/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php): Failed to open stream: No such file or directory in /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+[2026-01-08 14:05:17] Exception: Error
+Message: Failed opening required '/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php')
+File: /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+Trace:
+#0 {main}
+--------------------------------------------------------------------------------
+[2026-01-08 14:05:18] WARNING: require_once(/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php): Failed to open stream: No such file or directory in /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+[2026-01-08 14:05:18] Exception: Error
+Message: Failed opening required '/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php')
+File: /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+Trace:
+#0 {main}
+--------------------------------------------------------------------------------
+[2026-01-08 14:05:26] WARNING: require_once(/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php): Failed to open stream: No such file or directory in /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+[2026-01-08 14:05:26] Exception: Error
+Message: Failed opening required '/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php')
+File: /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+Trace:
+#0 {main}
+--------------------------------------------------------------------------------
+[2026-01-08 14:05:28] WARNING: require_once(/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php): Failed to open stream: No such file or directory in /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+[2026-01-08 14:05:28] Exception: Error
+Message: Failed opening required '/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php')
+File: /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+Trace:
+#0 {main}
+--------------------------------------------------------------------------------
+[2026-01-08 14:05:33] WARNING: require_once(/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php): Failed to open stream: No such file or directory in /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+[2026-01-08 14:05:33] Exception: Error
+Message: Failed opening required '/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php')
+File: /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+Trace:
+#0 {main}
+--------------------------------------------------------------------------------
+[2026-01-08 14:05:37] WARNING: require_once(/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php): Failed to open stream: No such file or directory in /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+[2026-01-08 14:05:37] Exception: Error
+Message: Failed opening required '/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php')
+File: /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+Trace:
+#0 {main}
+--------------------------------------------------------------------------------
+[2026-01-08 14:05:41] WARNING: require_once(/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php): Failed to open stream: No such file or directory in /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+[2026-01-08 14:05:41] Exception: Error
+Message: Failed opening required '/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php')
+File: /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+Trace:
+#0 {main}
+--------------------------------------------------------------------------------
+[2026-01-08 14:05:48] WARNING: require_once(/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php): Failed to open stream: No such file or directory in /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+[2026-01-08 14:05:48] Exception: Error
+Message: Failed opening required '/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php')
+File: /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+Trace:
+#0 {main}
+--------------------------------------------------------------------------------
+[2026-01-08 14:05:55] WARNING: require_once(/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php): Failed to open stream: No such file or directory in /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+[2026-01-08 14:05:55] Exception: Error
+Message: Failed opening required '/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php')
+File: /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+Trace:
+#0 {main}
+--------------------------------------------------------------------------------
+[2026-01-08 14:05:57] WARNING: require_once(/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php): Failed to open stream: No such file or directory in /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+[2026-01-08 14:05:57] Exception: Error
+Message: Failed opening required '/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php')
+File: /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+Trace:
+#0 {main}
+--------------------------------------------------------------------------------
+[2026-01-08 14:06:05] WARNING: require_once(/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php): Failed to open stream: No such file or directory in /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+[2026-01-08 14:06:05] Exception: Error
+Message: Failed opening required '/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php')
+File: /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+Trace:
+#0 {main}
+--------------------------------------------------------------------------------
+[2026-01-08 14:06:08] WARNING: require_once(/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php): Failed to open stream: No such file or directory in /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+[2026-01-08 14:06:08] Exception: Error
+Message: Failed opening required '/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php')
+File: /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+Trace:
+#0 {main}
+--------------------------------------------------------------------------------
+[2026-01-08 14:06:13] WARNING: require_once(/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php): Failed to open stream: No such file or directory in /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+[2026-01-08 14:06:13] Exception: Error
+Message: Failed opening required '/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php')
+File: /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+Trace:
+#0 {main}
+--------------------------------------------------------------------------------
+[2026-01-08 14:06:17] WARNING: require_once(/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php): Failed to open stream: No such file or directory in /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+[2026-01-08 14:06:17] Exception: Error
+Message: Failed opening required '/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php')
+File: /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+Trace:
+#0 {main}
+--------------------------------------------------------------------------------
+[2026-01-08 14:06:20] WARNING: require_once(/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php): Failed to open stream: No such file or directory in /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+[2026-01-08 14:06:20] Exception: Error
+Message: Failed opening required '/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php')
+File: /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+Trace:
+#0 {main}
+--------------------------------------------------------------------------------
+[2026-01-08 14:06:30] WARNING: require_once(/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php): Failed to open stream: No such file or directory in /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+[2026-01-08 14:06:30] Exception: Error
+Message: Failed opening required '/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php')
+File: /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+Trace:
+#0 {main}
+--------------------------------------------------------------------------------
+[2026-01-08 14:06:30] WARNING: require_once(/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php): Failed to open stream: No such file or directory in /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+[2026-01-08 14:06:30] Exception: Error
+Message: Failed opening required '/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php')
+File: /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+Trace:
+#0 {main}
+--------------------------------------------------------------------------------
+[2026-01-08 14:06:35] WARNING: require_once(/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php): Failed to open stream: No such file or directory in /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+[2026-01-08 14:06:35] Exception: Error
+Message: Failed opening required '/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php')
+File: /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+Trace:
+#0 {main}
+--------------------------------------------------------------------------------
+[2026-01-08 14:06:38] WARNING: require_once(/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php): Failed to open stream: No such file or directory in /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+[2026-01-08 14:06:38] Exception: Error
+Message: Failed opening required '/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php')
+File: /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+Trace:
+#0 {main}
+--------------------------------------------------------------------------------
+[2026-01-08 14:06:39] WARNING: require_once(/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php): Failed to open stream: No such file or directory in /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+[2026-01-08 14:06:39] Exception: Error
+Message: Failed opening required '/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php')
+File: /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+Trace:
+#0 {main}
+--------------------------------------------------------------------------------
+[2026-01-08 14:06:46] WARNING: require_once(/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php): Failed to open stream: No such file or directory in /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+[2026-01-08 14:06:46] Exception: Error
+Message: Failed opening required '/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php')
+File: /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+Trace:
+#0 {main}
+--------------------------------------------------------------------------------
+[2026-01-08 14:06:53] WARNING: require_once(/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php): Failed to open stream: No such file or directory in /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+[2026-01-08 14:06:53] Exception: Error
+Message: Failed opening required '/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php')
+File: /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+Trace:
+#0 {main}
+--------------------------------------------------------------------------------
+[2026-01-08 14:07:03] WARNING: require_once(/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php): Failed to open stream: No such file or directory in /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+[2026-01-08 14:07:03] Exception: Error
+Message: Failed opening required '/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php')
+File: /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+Trace:
+#0 {main}
+--------------------------------------------------------------------------------
+[2026-01-08 14:07:19] WARNING: require_once(/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php): Failed to open stream: No such file or directory in /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+[2026-01-08 14:07:19] Exception: Error
+Message: Failed opening required '/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php')
+File: /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+Trace:
+#0 {main}
+--------------------------------------------------------------------------------
+[2026-01-08 14:07:25] WARNING: require_once(/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php): Failed to open stream: No such file or directory in /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+[2026-01-08 14:07:25] Exception: Error
+Message: Failed opening required '/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php')
+File: /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+Trace:
+#0 {main}
+--------------------------------------------------------------------------------
+[2026-01-08 14:07:25] WARNING: require_once(/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php): Failed to open stream: No such file or directory in /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+[2026-01-08 14:07:25] Exception: Error
+Message: Failed opening required '/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php')
+File: /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+Trace:
+#0 {main}
+--------------------------------------------------------------------------------
+[2026-01-08 14:07:30] WARNING: require_once(/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php): Failed to open stream: No such file or directory in /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+[2026-01-08 14:07:30] Exception: Error
+Message: Failed opening required '/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php')
+File: /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+Trace:
+#0 {main}
+--------------------------------------------------------------------------------
+[2026-01-08 14:07:39] WARNING: require_once(/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php): Failed to open stream: No such file or directory in /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+[2026-01-08 14:07:39] Exception: Error
+Message: Failed opening required '/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php')
+File: /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+Trace:
+#0 {main}
+--------------------------------------------------------------------------------
+[2026-01-08 14:07:48] WARNING: require_once(/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php): Failed to open stream: No such file or directory in /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+[2026-01-08 14:07:48] Exception: Error
+Message: Failed opening required '/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php')
+File: /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+Trace:
+#0 {main}
+--------------------------------------------------------------------------------
+[2026-01-08 14:08:01] WARNING: require_once(/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php): Failed to open stream: No such file or directory in /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+[2026-01-08 14:08:01] Exception: Error
+Message: Failed opening required '/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php')
+File: /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+Trace:
+#0 {main}
+--------------------------------------------------------------------------------
+[2026-01-08 14:08:14] WARNING: require_once(/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php): Failed to open stream: No such file or directory in /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+[2026-01-08 14:08:14] Exception: Error
+Message: Failed opening required '/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php')
+File: /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+Trace:
+#0 {main}
+--------------------------------------------------------------------------------
+[2026-01-08 14:08:25] WARNING: require_once(/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php): Failed to open stream: No such file or directory in /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+[2026-01-08 14:08:25] Exception: Error
+Message: Failed opening required '/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php')
+File: /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+Trace:
+#0 {main}
+--------------------------------------------------------------------------------
+[2026-01-08 14:08:26] WARNING: require_once(/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php): Failed to open stream: No such file or directory in /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+[2026-01-08 14:08:26] Exception: Error
+Message: Failed opening required '/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php')
+File: /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+Trace:
+#0 {main}
+--------------------------------------------------------------------------------
+[2026-01-08 14:08:30] WARNING: require_once(/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php): Failed to open stream: No such file or directory in /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+[2026-01-08 14:08:30] Exception: Error
+Message: Failed opening required '/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php')
+File: /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+Trace:
+#0 {main}
+--------------------------------------------------------------------------------
+[2026-01-08 14:08:32] WARNING: require_once(/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php): Failed to open stream: No such file or directory in /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+[2026-01-08 14:08:32] Exception: Error
+Message: Failed opening required '/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php')
+File: /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+Trace:
+#0 {main}
+--------------------------------------------------------------------------------
+[2026-01-08 14:08:40] WARNING: require_once(/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php): Failed to open stream: No such file or directory in /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+[2026-01-08 14:08:40] Exception: Error
+Message: Failed opening required '/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php')
+File: /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+Trace:
+#0 {main}
+--------------------------------------------------------------------------------
+[2026-01-08 14:08:46] WARNING: require_once(/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php): Failed to open stream: No such file or directory in /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+[2026-01-08 14:08:46] Exception: Error
+Message: Failed opening required '/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php')
+File: /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+Trace:
+#0 {main}
+--------------------------------------------------------------------------------
+[2026-01-08 14:08:52] WARNING: require_once(/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php): Failed to open stream: No such file or directory in /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+[2026-01-08 14:08:52] Exception: Error
+Message: Failed opening required '/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php')
+File: /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+Trace:
+#0 {main}
+--------------------------------------------------------------------------------
+[2026-01-08 14:09:13] WARNING: require_once(/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php): Failed to open stream: No such file or directory in /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+[2026-01-08 14:09:13] Exception: Error
+Message: Failed opening required '/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php')
+File: /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+Trace:
+#0 {main}
+--------------------------------------------------------------------------------
+[2026-01-08 14:09:15] WARNING: require_once(/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php): Failed to open stream: No such file or directory in /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+[2026-01-08 14:09:15] Exception: Error
+Message: Failed opening required '/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php')
+File: /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+Trace:
+#0 {main}
+--------------------------------------------------------------------------------
+[2026-01-08 14:09:21] WARNING: require_once(/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php): Failed to open stream: No such file or directory in /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+[2026-01-08 14:09:21] Exception: Error
+Message: Failed opening required '/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php')
+File: /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+Trace:
+#0 {main}
+--------------------------------------------------------------------------------
+[2026-01-08 14:09:29] WARNING: require_once(/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php): Failed to open stream: No such file or directory in /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+[2026-01-08 14:09:29] Exception: Error
+Message: Failed opening required '/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php')
+File: /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+Trace:
+#0 {main}
+--------------------------------------------------------------------------------
+[2026-01-08 14:09:48] WARNING: require_once(/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php): Failed to open stream: No such file or directory in /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+[2026-01-08 14:09:48] Exception: Error
+Message: Failed opening required '/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php')
+File: /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+Trace:
+#0 {main}
+--------------------------------------------------------------------------------
+[2026-01-08 14:09:58] WARNING: require_once(/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php): Failed to open stream: No such file or directory in /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+[2026-01-08 14:09:58] Exception: Error
+Message: Failed opening required '/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php')
+File: /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+Trace:
+#0 {main}
+--------------------------------------------------------------------------------
+[2026-01-08 14:10:00] WARNING: require_once(/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php): Failed to open stream: No such file or directory in /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+[2026-01-08 14:10:00] Exception: Error
+Message: Failed opening required '/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php')
+File: /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+Trace:
+#0 {main}
+--------------------------------------------------------------------------------
+[2026-01-08 14:10:02] WARNING: require_once(/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php): Failed to open stream: No such file or directory in /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+[2026-01-08 14:10:02] Exception: Error
+Message: Failed opening required '/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php')
+File: /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+Trace:
+#0 {main}
+--------------------------------------------------------------------------------
+[2026-01-08 14:10:09] WARNING: require_once(/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php): Failed to open stream: No such file or directory in /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+[2026-01-08 14:10:09] Exception: Error
+Message: Failed opening required '/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php')
+File: /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+Trace:
+#0 {main}
+--------------------------------------------------------------------------------
+[2026-01-08 14:10:13] WARNING: require_once(/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php): Failed to open stream: No such file or directory in /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+[2026-01-08 14:10:13] Exception: Error
+Message: Failed opening required '/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php')
+File: /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+Trace:
+#0 {main}
+--------------------------------------------------------------------------------
+[2026-01-08 14:10:16] WARNING: require_once(/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php): Failed to open stream: No such file or directory in /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+[2026-01-08 14:10:16] Exception: Error
+Message: Failed opening required '/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php')
+File: /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+Trace:
+#0 {main}
+--------------------------------------------------------------------------------
+[2026-01-08 14:10:23] WARNING: require_once(/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php): Failed to open stream: No such file or directory in /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+[2026-01-08 14:10:23] Exception: Error
+Message: Failed opening required '/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php')
+File: /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+Trace:
+#0 {main}
+--------------------------------------------------------------------------------
+[2026-01-08 14:11:00] WARNING: require_once(/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php): Failed to open stream: No such file or directory in /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+[2026-01-08 14:11:00] Exception: Error
+Message: Failed opening required '/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php')
+File: /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+Trace:
+#0 {main}
+--------------------------------------------------------------------------------
+[2026-01-08 14:11:12] WARNING: require_once(/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php): Failed to open stream: No such file or directory in /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+[2026-01-08 14:11:12] Exception: Error
+Message: Failed opening required '/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php')
+File: /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+Trace:
+#0 {main}
+--------------------------------------------------------------------------------
+[2026-01-08 14:11:24] WARNING: require_once(/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php): Failed to open stream: No such file or directory in /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+[2026-01-08 14:11:24] Exception: Error
+Message: Failed opening required '/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php')
+File: /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+Trace:
+#0 {main}
+--------------------------------------------------------------------------------
+[2026-01-08 14:11:29] WARNING: require_once(/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php): Failed to open stream: No such file or directory in /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+[2026-01-08 14:11:29] Exception: Error
+Message: Failed opening required '/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php')
+File: /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+Trace:
+#0 {main}
+--------------------------------------------------------------------------------
+[2026-01-08 14:11:50] WARNING: require_once(/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php): Failed to open stream: No such file or directory in /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+[2026-01-08 14:11:50] Exception: Error
+Message: Failed opening required '/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php')
+File: /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+Trace:
+#0 {main}
+--------------------------------------------------------------------------------
+[2026-01-08 14:12:24] WARNING: require_once(/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php): Failed to open stream: No such file or directory in /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+[2026-01-08 14:12:24] Exception: Error
+Message: Failed opening required '/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php')
+File: /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+Trace:
+#0 {main}
+--------------------------------------------------------------------------------
+[2026-01-08 14:12:49] WARNING: require_once(/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php): Failed to open stream: No such file or directory in /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+[2026-01-08 14:12:49] Exception: Error
+Message: Failed opening required '/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php')
+File: /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+Trace:
+#0 {main}
+--------------------------------------------------------------------------------
+[2026-01-08 14:12:59] WARNING: require_once(/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php): Failed to open stream: No such file or directory in /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+[2026-01-08 14:12:59] Exception: Error
+Message: Failed opening required '/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php')
+File: /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+Trace:
+#0 {main}
+--------------------------------------------------------------------------------
+[2026-01-08 14:13:59] WARNING: require_once(/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php): Failed to open stream: No such file or directory in /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+[2026-01-08 14:13:59] Exception: Error
+Message: Failed opening required '/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php')
+File: /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+Trace:
+#0 {main}
+--------------------------------------------------------------------------------
+[2026-01-08 14:14:18] WARNING: require_once(/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php): Failed to open stream: No such file or directory in /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+[2026-01-08 14:14:18] Exception: Error
+Message: Failed opening required '/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php')
+File: /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+Trace:
+#0 {main}
+--------------------------------------------------------------------------------
+[2026-01-08 14:14:59] WARNING: require_once(/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php): Failed to open stream: No such file or directory in /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+[2026-01-08 14:14:59] Exception: Error
+Message: Failed opening required '/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php')
+File: /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+Trace:
+#0 {main}
+--------------------------------------------------------------------------------
+[2026-01-08 14:15:18] WARNING: require_once(/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php): Failed to open stream: No such file or directory in /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+[2026-01-08 14:15:18] Exception: Error
+Message: Failed opening required '/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php')
+File: /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+Trace:
+#0 {main}
+--------------------------------------------------------------------------------
+[2026-01-08 14:16:18] WARNING: require_once(/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php): Failed to open stream: No such file or directory in /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+[2026-01-08 14:16:18] Exception: Error
+Message: Failed opening required '/home/szabolcs/padlascrm/middleware/SSEConnectionLimiter.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php')
+File: /home/szabolcs/padlascrm/notifications_sse.php (Line: 13)
+Trace:
+#0 {main}
+--------------------------------------------------------------------------------
